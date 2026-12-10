@@ -6,6 +6,7 @@
 
 
 BioHelix Genesis Studio is a high-precision, browser-native bioinformatics platform engineered to execute pairwise sequence alignment, in-silico Central Dogma translation, point mutation classification, k-mer vector analytics, and encrypted lab documentation entirely within local browser RAM—with zero server uploads or external API dependencies.
+
 🌐 Live Portfolio & Ecosystem: deneth-portfolio.vercel.app
 📍 Architected in: Galle, Sri Lanka
 
