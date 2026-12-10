@@ -365,6 +365,7 @@
               <span class="text-[11px] font-normal text-slate-400">(මුල් ජාන අනුක්‍රමය)</span>
             </label>
             <span id="refMetaBadge" class="text-[11px] font-mono text-slate-400 bg-slate-900 px-2 py-0.5 rounded-lg border border-slate-800">0 bp</span>
+            <button type="button" onclick="const b=document.getElementById('refInput');b.value='';b.focus();b.dispatchEvent(new Event('input',{bubbles:true}));document.getElementById('refMetaBadge').innerText='0 bp';" class="text-[11px] font-medium text-rose-300 hover:text-white bg-rose-950/60 hover:bg-rose-600/80 px-2 py-0.5 rounded-lg border border-rose-800/60 transition cursor-pointer">✕ Clear</button>
           </div>
           <textarea id="refInput" rows="4" spellcheck="false" placeholder=">Reference_WildType&#10;ATGGTGCACCTGACTCCTGAGGAGAAGTCTGCCGTTACTGCCCTGTGGGGCAAGGTGAAC..."
             class="w-full rounded-xl bg-slate-950/90 border border-slate-700/80 focus:border-emerald-400 focus:ring-1 focus:ring-emerald-400/40 p-3 font-mono text-xs text-slate-200 placeholder-slate-600 transition"></textarea>
