@@ -3167,36 +3167,6 @@ ATGGTGCACCTGACTCCTGTGGAGAAGTCTGCCGTTACTGCCCTGTGGGGCAAGGTGAACGTGGATGAAGTTGGTGGTGA
       else if (h === '#privacy-policy' || h === '#privacy') openInfoModal('privacy');
       else if (h === '#contact') openInfoModal('contact');
     });
-    // Auto-Inject Dual Clear Buttons & Handler (Single-Block Integration)
-(function initFastClearButtons() {
-  const configs = [
-    { inputId: 'refInput', badgeId: 'refMetaBadge', title: 'Clear Reference Sequence' },
-    { inputId: 'queryInput', badgeId: 'queryMetaBadge', title: 'Clear Query Sequence' }
-  ];
-
-  configs.forEach(({ inputId, badgeId, title }) => {
-    const badge = document.getElementById(badgeId);
-    const input = document.getElementById(inputId);
-    if (!badge || !input || document.getElementById('clearBtn_' + inputId)) return;
-
-    const btn = document.createElement('button');
-    btn.id = 'clearBtn_' + inputId;
-    btn.type = 'button';
-    btn.title = title;
-    btn.innerText = '✕ Clear';
-    btn.className = 'text-[11px] font-medium text-rose-300 hover:text-white bg-rose-950/60 hover:bg-rose-600/80 px-2 py-0.5 rounded-lg border border-rose-800/60 transition cursor-pointer ml-1.5';
-
-    btn.onclick = () => {
-      input.value = '';
-      input.focus();
-      input.dispatchEvent(new Event('input', { bubbles: true }));
-      badge.innerText = '0 bp';
-    };
-
-    badge.insertAdjacentElement('afterend', btn);
-  });
-})();
-
   </script>
 </body>
 </html>
