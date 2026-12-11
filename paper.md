@@ -52,8 +52,9 @@ To evaluate client-side execution efficiency, BioHelix Genesis Studio (v4.5) was
 
 # Availability
 
-* **Live Web Application:** https://vercel.app
-* **Source Code Repository:** https://github.com
-* **CERN Zenodo Archival DOI:** https://doi.org
+* **Live Web Application:** https://biohelix-genesis-studio-yn3o.vercel.app
+* **Source Code Repository:** https://github.com/gunawardhanadeneth2006-commits/biohelix-genesis-studio
+* **CERN Zenodo Archival DOI:** https://doi.org/10.5281/zenodo.25052386
+
 
 # References
