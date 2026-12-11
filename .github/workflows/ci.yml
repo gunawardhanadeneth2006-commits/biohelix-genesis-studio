@@ -1,0 +1,31 @@
+name: BioHelix Scientific CI & JOSS Paper Validation
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  run-bioinformatics-tests:
+    name: Automated Algorithm & Proteomics Verification
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout BioHelix Repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Execute Scientific Unit Tests
+        run: node tests/test_biohelix.js
+
+      - name: Verify JOSS Paper & License Presence
+        run: |
+          test -f paper.md
+          test -f paper.bib
+          test -f LICENSE
+          echo "All required JOSS files verified successfully."
