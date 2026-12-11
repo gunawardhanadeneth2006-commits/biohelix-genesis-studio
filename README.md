@@ -4,6 +4,7 @@
 
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25052386-007ec6?style=for-the-badge)](https://doi.org/10.5281/zenodo.25052386)
 [![Scientific CI](https://github.com/gunawardhanadeneth2006-commits/biohelix-genesis-studio/actions/workflows/ci.yml/badge.svg)](https://github.com/gunawardhanadeneth2006-commits/biohelix-genesis-studio/actions/workflows/ci.yml)
+[![Featured on Product Hunt](https://img.shields.io/badge/Product%20Hunt-Featured%20Launch-ff6154?style=for-the-badge&logo=producthunt&logoColor=white)](https://www.producthunt.com/posts/biohelix-genesis-studio)
 
 
 BioHelix Genesis Studio is a high-precision, browser-native bioinformatics platform engineered to execute pairwise sequence alignment, in-silico Central Dogma translation, point mutation classification, k-mer vector analytics, and encrypted lab documentation entirely within local browser RAM—with zero server uploads or external API dependencies.
